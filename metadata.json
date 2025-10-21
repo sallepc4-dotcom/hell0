@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Gemini WhatsApp Clone",
+  "description": "A visually appealing clone of the WhatsApp web interface, built with React and Tailwind CSS. It features a smart reply suggestion powered by the Gemini API to showcase AI integration in a familiar chat application.",
+  "requestFramePermissions": []
+}
